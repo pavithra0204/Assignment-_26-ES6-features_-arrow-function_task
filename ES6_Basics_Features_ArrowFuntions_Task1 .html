@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <h2>ES6 Basics: let, const, template literals, default parameters</h2>
+    <script>
+      //1. Rewrite code with let and const.
+
+      const name = "pavithra";
+      let age = 20;
+      age = 21; // allowed
+      console.log(name);
+      console.log(age);
+
+      //example for const ..we can modify value inside object /array
+      const numbers = [1, 2, 3, 4];
+      numbers.push(5); //allowed
+      console.log(numbers);
+
+      const person = { name: "pavi" };
+      person.name = "pavithra";
+      console.log(person);
+
+      //2. use template literals with variables.
+
+      const petname = "Giri";
+      const city = "chennai";
+
+      const message = `My name is ${petname} and i live in ${city}`;
+      console.log(message);
+
+      //3. Create a function with default parameter values.
+
+      function multiply(a = 6, b = 1) {
+        return `Result is ${a * b}`;
+      }
+      console.log(multiply());
+      console.log(multiply(5 * 9));
+
+      function welcome(user = "pooja", place = "chennai") {
+        return `Welcome ${user} from ${place}`;
+      }
+      console.log(welcome());
+      console.log("pavithra", "Bangalore");
+    </script>
+  </body>
+</html>

@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      // 1. Write concise arrow functions.
+
+       // Arrow Function - Basic Syntax 
+    const add = (a, b , c) => a + b + c; 
+    console.log("Arrow Function: 9 + 4 + 8 :", add(9,  4 , 8)); 
+ 
+      
+    // Arrow Function with single parameter (no parentheses needed) 
+    const square = x => x * x; 
+    console.log("Arrow Function Square of 18:", square(18));
+    
+     // Arrow Function inside array.map() 
+    const numbers = [2, 4, 6, 8]; 
+    const doubled = numbers.map(num => num * 6); 
+    console.log("Array.map() with Arrow Function:", doubled);
+     
+    </script>
+  </body>
+</html>
